@@ -16,7 +16,7 @@
 
 ## Overview
 
-Pathological alterations in adipose tissue are a major driver of systemic insulin resistance and the development of metabolic syndrome. Despite its central role, the mechanisms leading to adipose tissue dysfunction remain poorly understood, largely because dysfunctional adipocyte populations cannot yet be reliably identified or selectively targeted. Building on our previous work and ongoing research in the laboratory, we have shown that both white and brown adipose tissues are highly heterogeneous, exhibiting substantial functional and developmental diversity. Importantly, differences between distinct adipocyte populations across these depots can be detected through specific cell‑surface features.
+Pathological alterations in adipose tissue are a major driver of systemic insulin resistance and the development of metabolic syndrome. Despite their central role, the mechanisms leading to adipose tissue dysfunction remain poorly understood, largely because dysfunctional adipocyte populations cannot yet be reliably identified or selectively targeted. Building on our previous work and ongoing research in the laboratory, we have shown that both white and brown adipose tissues are highly heterogeneous, exhibiting substantial functional and developmental diversity. Importantly, differences between distinct adipocyte populations across these depots can be detected through specific cell‑surface features.
 Therefore, the primary objective of our research is to identify the specific adipocyte subpopulations and signalling pathways that initiate local adipose tissue dysfunction and drive the progression toward systemic insulin resistance.
 
 
@@ -35,7 +35,7 @@ All the data and notebooks required for performing temporal integrative genomics
 | [Yan et al.](https://diabetesjournals.org/diabetes/article/72/Supplement_1/1666-P/150177)  | [__`GSE...`__]  |[adipocyte_scRNAseq_imuneCells.ipynb](https://github.com/viktormiok/scRNAseq_Adipocyte_ImmuneCells/blob/main/notebooks/adipocyte_scRNAseq_imuneCells.ipynb) |
 | [Altun et al.](https://www.biorxiv.org/content/10.1101/2025.02.08.637214v1)| [__`GSE...`__]  |[igf1_preadipocytes_full_analysis_v0_.ipynb](https://github.com/viktormiok/scRNAseq_AdipocyteSubtyping/blob/main/notebooks/asc1_white_vs_beige_adipocyte_fate.ipynb) |
 
-To access one of the data sets, for instance, GSE164350, you must run the code below. Unpacking the data requires the tar and gunzip utilities, which should already be available on most systems.
+To access one of the datasets, for instance, GSE164350, you must run the code below. Unpacking the data requires the tar and gunzip utilities, which should already be available on most systems.
 
 ```
 cd ../  #To get to the main GitHub repo folder
