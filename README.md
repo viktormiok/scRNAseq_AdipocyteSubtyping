@@ -22,7 +22,7 @@ Therefore, the primary objective of our research is to identify the specific adi
 
 ## Implementation
 
-Python pipeline for analysis and visualization of scRNA-seq data from adolescent (2w) and adult (8w) mice of brown, perigonadal, and subcutaneous adipose depots.
+Python pipeline for analysis and visualization of scRNA-seq data from adolescent (2w) and adult (8w) mice from brown, perigonadal, and subcutaneous adipose depots.
 
 <img src="https://user-images.githubusercontent.com/22052679/148747517-60266170-396b-43e2-82cd-a226077820dc.png" align="top" height="700" width="600">
 
